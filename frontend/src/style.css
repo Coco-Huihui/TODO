@@ -1,0 +1,192 @@
+/* 全局样式重置 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Microsoft YaHei", sans-serif;
+}
+
+body {
+  background-color: #f5f7fa;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* 容器 */
+.container {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 0 20px;
+}
+
+/* 卡片 */
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.08);
+  margin-bottom: 20px;
+}
+
+/* 标题 */
+.title {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #222;
+  font-size: 22px;
+}
+
+/* 输入框 */
+.input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+  margin-bottom: 12px;
+  outline: none;
+  transition: border 0.3s;
+}
+
+.input:focus {
+  border-color: #409eff;
+}
+
+/* 按钮通用 */
+.btn {
+  width: 100%;
+  padding: 2px;
+  background-color: #409eff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background-color: #338ecc;
+}
+
+.btn-delete {
+  width: 60px;
+}
+
+/* 次要按钮 */
+.btn-outline {
+  background: white;
+  color: #409eff;
+  border: 1px solid #409eff;
+}
+
+.btn-outline:hover {
+  background: #f0f7ff;
+}
+
+/* 危险按钮 */
+.btn-danger {
+  background-color: #f56c6c;
+}
+
+.btn-danger:hover {
+  background-color: #e04a4a;
+}
+
+/* 切换文字 */
+.toggle {
+  text-align: center;
+  margin-top: 12px;
+  color: #409eff;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.toggle:hover {
+  text-decoration: underline;
+}
+
+/* 用户栏 */
+.user-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.user-bar h3 {
+  font-size: 18px;
+  color: #333;
+}
+
+.user-bar .btn-group {
+  display: flex;
+  gap: 8px;
+}
+
+/* 待办添加区域 */
+.add-todo {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.add-todo .input {
+  flex: 1;
+  margin-bottom: 0;
+}
+
+.add-todo .btn {
+  width: auto;
+  padding: 0 20px;
+}
+
+/* 待办列表 */
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 15px;
+}
+
+.todo-item:last-child {
+  border-bottom: none;
+}
+
+.todo-item span {
+  flex: 1;
+}
+
+.todo-item .btn {
+  padding: 6px 10px;
+  font-size: 13px;
+}
+
+/* 空状态 */
+.empty {
+  text-align: center;
+  color: #999;
+  padding: 20px 0;
+}
+
+/* 修改密码面板 */
+.pwd-panel {
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 18px;
+  margin-bottom: 20px;
+  background: #fafbfc;
+}
+
+.pwd-panel h4 {
+  margin-bottom: 12px;
+  color: #555;
+}
+
+.pwd-panel .btn-group {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
